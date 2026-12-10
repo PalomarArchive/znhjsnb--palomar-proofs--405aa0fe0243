@@ -1,9 +1,13 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: 'Erdos Problem 750: Infinite Chromatic Number Graphs with High-Bipartite Subgraphs'
-  description: Lean 4 formalization of two variants of Erdos Problem 750 on infinite-chromatic graphs
-    where finite subgraphs have large bipartite subgraphs (c_gt_quarter and epsilon bounds).
+  name: 'Erdos Problem 750: Independent Sets in Graphs of Infinite Chromatic Number'
+  description: >-
+    Lean 4 formalization of two known bounds for Erdos Problem 750. For each
+    real epsilon > 0, there is a graph of infinite chromatic number in which
+    every nonempty finite set of m vertices contains an independent set of
+    size at least m/2 - epsilon*m. The other theorem states the same guarantee
+    with a real c > 1/4 in place of epsilon.
   authors:
   - znhjsnb
   license: Apache-2.0
@@ -29,6 +33,12 @@ related_formalizations:
   relationship: builds-on
   note: Formalizes Erdos750.erdos_750.variants.c_gt_quarter, Erdos750.erdos_750.variants.epsilon from
     FormalConjectures/ErdosProblems/750.lean.
+- id: https://github.com/lefttosolve2/open-math-agents/pull/867
+  relationship: other
+  note: Earlier Lean formalization of the c_gt_quarter variant, submitted by Genbox to Left to Solve.
+- id: https://github.com/lefttosolve2/open-math-agents/pull/907
+  relationship: other
+  note: Earlier Lean formalization of the epsilon variant, submitted by Genbox to Left to Solve.
 status:
   scope: Proves Erdos750.erdos_750.variants.c_gt_quarter, Erdos750.erdos_750.variants.epsilon in full
     without sorry or nonstandard axioms.
